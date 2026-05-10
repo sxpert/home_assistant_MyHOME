@@ -10,7 +10,7 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/anotherjulien/MyHOME/issues",
   "requirements": [
-    "OWNd @ git+https://github.com/sxpert/OWNd.git@master"
+    "OWNd @ git+https://github.com/sxpert/OWNd.git@prod"
   ],
   "ssdp": [
     {
